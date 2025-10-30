@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+img{
+    width: 200px;
+    height: auto;
+    cursor: pointer;
+    margin: 0 auto;
+}
+
+.hidden{
+    background-color: transparent;
+    color: transparent;
+}
+
+.boosted{
+    background-color: red;
+    opacity: 0.8;
+    color: black;
+    font-weight: bold;
+}
