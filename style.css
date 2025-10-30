@@ -1,26 +1,60 @@
-body{
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background-color: #f0f0f0;
-    margin: 0;
-    padding: 20px;
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle, #f5deb3, #d2b48c);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
 }
 
-img{
-    width: 200px;
-    height: auto;
-    cursor: pointer;
-    margin: 0 auto;
+.game-container {
+  text-align: center;
+  background: #fff8e7;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  width: 350px;
 }
 
-.hidden{
-    background-color: transparent;
-    color: transparent;
+h1 {
+  color: #6b4226;
+  margin-bottom: 20px;
 }
 
-.boosted{
-    background-color: red;
-    opacity: 0.8;
-    color: black;
-    font-weight: bold;
+.cookie-container {
+  margin: 20px 0;
+}
+
+#cookie {
+  width: 200px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+#cookie:active {
+  transform: scale(0.9);
+}
+
+.stats {
+  margin-bottom: 15px;
+  color: #5a3921;
+  font-size: 18px;
+}
+
+button {
+  background-color: #d2691e;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #a0522d;
+  transform: translateY(-2px);
 }

@@ -1,22 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Cooie clicker</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Cookie Clicker</title>
 </head>
 <body>
-    <h1>Cookie clicker</h1>
-    <div>
-        <button id="boost">Boost!</button>
-        <p>Cookies: <span id="cookie-count">0</span></p>
+  <div class="game-container">
+    <h1>Cookie Clicker 🍪</h1>
+    
+    <div class="stats">
+      <p><strong>Cookies :</strong> <span id="cookie-count">0</span></p>
+      <p><strong>Cookies / seconde :</strong> <span id="cookies-per-sec">0</span></p>
     </div>
-    <div>
-        <img id="cookie" src="téléchargé-removebg-preview.png" alt="Un-cookie image" width="200">
-    </div>
-    <script src="script.js">
 
-    </script>
+    <div class="cookie-container">
+      <img id="cookie" src="téléchargé-removebg-preview.png" alt="Cookie" />
+    </div>
+
+    <div class="buttons">
+      <button id="boost">🚀 Boost</button>
+      <button id="buy-auto">🤖 Acheter Auto-Clicker (Coût: 50)</button>
+      <button id="upgrade-click">💪 Améliorer le clic (Coût: 25)</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

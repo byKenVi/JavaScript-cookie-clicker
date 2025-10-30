@@ -18,6 +18,13 @@ function boostedClick(){
     {
         boost.innerText = "Boost indisponible";
         button.classList.add('enabled');
+        button.disabled = true;
+        setTimeout(() => {
+            boost.innerText = "Booster 10 clics";
+            button.classList.remove('enabled');
+            button.disabled = false;
+            counter = 0;
+        }, 10000);
     }
 } 
 
