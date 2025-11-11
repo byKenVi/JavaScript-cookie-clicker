@@ -56,5 +56,14 @@ button {
 
 button:hover {
   background-color: #a0522d;
-  transform: translateY(-2px);
+  transform: translateY(-4px);
+}
+
+#boost:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+#boost.enabled {
+  background-color: #ff6600;
 }
